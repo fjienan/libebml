@@ -34,6 +34,7 @@
 */
 #include <cassert>
 #include <climits>
+#include <limits>
 
 #include "ebml/EbmlSInteger.h"
 
